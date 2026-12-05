@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node / Web
+node_modules/
+dist/
+.turbo/
+*.tsbuildinfo
+
+# Env & local state
+.env
+.env.*
+.env*
+!.env.example
+.vercel/
+.vercel
+*.log

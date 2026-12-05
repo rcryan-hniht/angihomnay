@@ -1,0 +1,13 @@
+{
+  "name": "angihomnay",
+  "private": true,
+  "scripts": {
+    "api:test": "cd apps/api && uv run pytest -v",
+    "api:dev": "cd apps/api && uv run uvicorn app.main:app --reload --port 8000",
+    "web:dev": "pnpm --dir apps/web dev",
+    "web:build": "pnpm --dir apps/web build",
+    "mobile:build": "pnpm --dir apps/mobile build",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down"
+  }
+}

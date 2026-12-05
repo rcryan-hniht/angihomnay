@@ -1,0 +1,12 @@
+node_modules
+apps/web/node_modules
+apps/mobile
+apps/api/.venv
+apps/api/.pytest_cache
+__pycache__
+.git
+.superpowers
+.taste-skill
+AGENTS.md
+prompt.md
+*.log
